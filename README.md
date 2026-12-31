@@ -1,6 +1,6 @@
 # ishanuyangoda.github.io
 
-My portfolio: the problems I help with, and how I've handled them before.
+My portfolio: what I do in customer success and revenue operations, with work you can open.
 
 Live at https://ishanuyangoda.github.io/
 
