@@ -71,6 +71,15 @@ h1 { font-size: clamp(42px, 6.3vw, 82px); line-height: 1.04; letter-spacing: -.0
 .row { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 48px; border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 28px; }
 .row p { margin: 0; }
 
+.said { padding: 88px 0 104px; border-top: 1px solid var(--rule); }
+.quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 88px; margin-top: 44px; }
+.main { grid-column: 1 / -1; }
+.said blockquote { font: 400 23px/1.45 Literata, Georgia, serif; color: var(--navy); text-wrap: pretty; }
+.said .main blockquote { font-size: clamp(27px, 3.3vw, 42px); line-height: 1.28; letter-spacing: -.015em; max-width: 24em; }
+.said figcaption { margin-top: 18px; font-size: 16px; line-height: 1.45; }
+.said figcaption b { display: block; color: var(--navy); font-weight: 650; }
+.more { margin-top: 52px; }
+
 .back { background: var(--mist); padding: 92px 0; }
 .jobs { margin: 36px 0 60px; }
 .jobs > div { display: grid; grid-template-columns: 3fr 7fr 2fr; gap: 32px; padding: 22px 0; border-top: 1px solid var(--rule); }
@@ -109,4 +118,5 @@ footer { padding: 24px 0 44px; border-top: 1px solid var(--rule); font-size: 15p
   .work { padding: 72px 0; } .back { padding: 68px 0; } .two { gap: 36px; }
   .jobs > div { grid-template-columns: 1fr; gap: 4px; } .yr { text-align: left; }
   .contact { padding: 76px 0 60px; }
+  .said { padding: 68px 0; } .quotes { grid-template-columns: 1fr; gap: 40px; margin-top: 30px; } .said blockquote { font-size: 20px; } .more { margin-top: 36px; }
 }
