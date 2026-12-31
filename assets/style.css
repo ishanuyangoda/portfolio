@@ -30,7 +30,7 @@ h1 { font-size: clamp(42px, 6.3vw, 82px); line-height: 1.04; letter-spacing: -.0
 .help { background: var(--navy); color: #C9D1E1; padding: 92px 0 104px; }
 .help h2, .help .big { color: #fff; }
 .sub { font-size: 19px; margin-top: 10px; }
-.pick { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: repeat(7, auto) 1fr; column-gap: 72px; margin-top: 52px; min-height: 640px; }
+.pick { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: repeat(7, auto) 1fr; column-gap: 72px; margin-top: 52px; min-height: 700px; }
 .pick > h3 { grid-column: 1; }
 .pick button { width: 100%; text-align: left; font: 450 25px/1.25 Literata, Georgia, serif; color: #9AA7C2; background: none; border: 0; border-top: 1px solid #34456B; padding: 19px 0; cursor: pointer; }
 .pick > h3:last-of-type button { border-bottom: 1px solid #34456B; }
@@ -58,6 +58,7 @@ h1 { font-size: clamp(42px, 6.3vw, 82px); line-height: 1.04; letter-spacing: -.0
 .map { display: grid; grid-template-columns: repeat(3, 1fr); font-size: 17px; line-height: 1.4; }
 .map > * { padding: 13px 16px 13px 0; border-top: 1px solid #34456B; }
 .map .h { border: 0; font-size: 15px; color: #9AA7C2; padding-top: 0; }
+.tools { grid-template-columns: 3fr 4fr 6fr; }
 .map b { color: var(--after); font-weight: 600; }
 
 .work { padding: 104px 0 96px; }
@@ -102,7 +103,7 @@ footer { padding: 24px 0 44px; border-top: 1px solid var(--rule); font-size: 15p
   .flow { grid-template-columns: 1fr; gap: 6px; }
   .flow li, .flow li:first-child { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), 50% 100%, 0 calc(100% - 10px)); padding: 14px 18px 24px; min-height: 0; margin: 0; }
   .flow li:last-child { clip-path: none; padding-bottom: 16px; }
-  .map { font-size: 15.5px; }
+  .map { font-size: 15px; } .map > * { padding-right: 10px; }
   .lead-work, .flip, .row, .two { grid-template-columns: 1fr; gap: 24px; }
   .flip { margin-top: 40px; padding-top: 40px; } .flip .shot { order: -1; }
   .work { padding: 72px 0; } .back { padding: 68px 0; } .two { gap: 36px; }
