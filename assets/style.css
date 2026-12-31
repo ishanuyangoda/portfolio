@@ -39,6 +39,7 @@ h1 { font-size: clamp(41px, 5.7vw, 76px); line-height: 1.06; letter-spacing: -.0
 .work h3 { font-size: 31px; line-height: 1.2; letter-spacing: -.01em; }
 .work h3 a { text-decoration-color: var(--after); text-decoration-thickness: 2px; }
 .work p { margin-top: 16px; }
+.work .note { font-size: 19px; margin-top: 12px; }
 .piece { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 56px; align-items: end; margin-top: 52px; }
 .flip { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); margin-top: 0; }
 .flip .shot { order: 2; }
