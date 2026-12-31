@@ -76,7 +76,6 @@ h1 { font-size: clamp(42px, 6.3vw, 82px); line-height: 1.04; letter-spacing: -.0
 .quotes h3 { font-size: 22px; padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
 .quotes figure { margin-top: 28px; }
 .quotes blockquote { font-size: 18px; line-height: 1.55; text-wrap: pretty; }
-.quotes blockquote p + p { margin-top: 12px; }
 .said .main { margin-top: 44px; }
 .main blockquote { font: 400 clamp(26px, 3.2vw, 41px)/1.28 Literata, Georgia, serif; color: var(--navy); letter-spacing: -.015em; max-width: 25em; text-wrap: pretty; }
 .said figcaption { margin-top: 12px; font-size: 16px; line-height: 1.45; }
