@@ -23,12 +23,12 @@ nav { display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 16px; }
 nav a { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 
-.intro { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 3.6fr); gap: 72px; align-items: end; padding-top: 44px; }
-.intro > div { padding-bottom: 64px; }
-h1 { font-size: clamp(42px, 6.3vw, 82px); line-height: 1.04; letter-spacing: -.03em; font-weight: 450; }
-.lead { font-size: 21px; line-height: 1.55; max-width: 54ch; margin-top: 30px; }
-.intro img { width: 100%; }
-.go { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 34px; font-weight: 600; color: var(--navy); }
+.intro { padding: 76px 0 88px; }
+h1 { font-size: clamp(42px, 7vw, 92px); line-height: 1.04; letter-spacing: -.03em; font-weight: 450; max-width: 13em; }
+.who { display: flex; gap: 36px; align-items: flex-start; margin-top: 52px; }
+.who img { flex: none; width: 128px; height: 128px; border-radius: 50%; }
+.lead { font-size: 21px; line-height: 1.55; max-width: 54ch; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 30px; font-weight: 600; color: var(--navy); }
 .go .book { margin: 0; }
 
 .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px; padding-bottom: 72px; margin-bottom: 76px; border-bottom: 1px solid #34456B; }
@@ -126,9 +126,9 @@ footer { padding: 24px 0 44px; border-top: 1px solid var(--rule); font-size: 15p
   nav { position: sticky; top: 0; z-index: 4; background: #fff; flex-wrap: nowrap; gap: 22px; padding: 12px 24px; font-size: 16px; white-space: nowrap; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--rule); }
   nav::-webkit-scrollbar { display: none; }
   .results { grid-template-columns: 1fr; gap: 28px; padding-bottom: 48px; margin-bottom: 52px; } .results dd { margin-top: 4px; max-width: none; }
-  .intro { grid-template-columns: 1fr; gap: 36px; padding-top: 38px; }
-  .intro > div { padding-bottom: 0; }
-  .lead { font-size: 19px; margin-top: 22px; }
+  .intro { padding: 36px 0 52px; }
+  .who { display: block; margin-top: 28px; } .who img { width: 88px; height: 88px; margin-bottom: 20px; }
+  .lead { font-size: 19px; }
   .help { padding: 48px 0 72px; }
   .pick { display: block; margin-top: 34px; min-height: 0; }
   .pick button { font-size: 23px; scroll-margin-top: 0; }
