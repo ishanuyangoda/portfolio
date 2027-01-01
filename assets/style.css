@@ -92,6 +92,8 @@ h1 { font-size: clamp(42px, 6.3vw, 82px); line-height: 1.04; letter-spacing: -.0
 
 .contact { padding: 108px 0 84px; }
 .contact p { font-size: 20px; margin-top: 16px; }
+.book { display: inline-block; margin-top: 30px; padding: 15px 28px; background: #16233F; color: #fff; font-weight: 600; font-size: 18px; text-decoration: none; }
+.book:hover { background: #2A3C66; }
 .links { display: flex; flex-wrap: wrap; gap: 10px 36px; color: var(--navy); font-weight: 600; }
 footer { padding: 24px 0 44px; border-top: 1px solid var(--rule); font-size: 15px; }
 
